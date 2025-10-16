@@ -1,0 +1,254 @@
+body {
+  font-family: 'Red Hat Display', sans-serif;
+}
+
+@media (max-width: 1024px){
+    body {
+        background-image: url('images/pattern-background-mobile.svg');
+        background-repeat: repeat-x;
+        background-color: hsl(225, 100%, 94%);
+        margin: 0%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .parent{
+        /* background-color: red; */
+        width: 93%;
+        
+        /* margin-top: 20%; */
+        background-color: white;
+        border-radius: 20px;
+        padding-bottom: 7%;
+        
+        /* position: absolute;
+        top: 50%;
+        left: 3.5%;
+        transform: translateY(-50%); */
+        
+        
+
+
+
+    }
+    img{
+        width: 100%;
+        border-radius: 20px 20px 0 0;
+
+    }
+    h1{
+        font-size: xx-large;
+        font-weight: 900;
+        color: hsl(223, 47%, 23%);
+        text-align: center;
+
+    }
+    .title { 
+        white-space: pre-line;
+        text-align: center;
+        font-size: large;
+        line-height: 1.8;
+        color: hsl(224, 23%, 55%);
+    }
+    svg {
+        width:48px; 
+        height:48px;
+        vertical-align: middle;
+        margin: 0 20px;
+        
+    }
+    .subscribe{
+        text-align: center;
+        border-radius: 10px;
+        padding: 5px 0;
+        margin: auto;
+        width: 90%;
+        background-color: hsl(225, 100%, 98%);
+        
+    }
+    .subscribe p{
+        
+        display: inline-block;
+        vertical-align: middle;
+        text-align: center;
+        
+    }
+    .subscribe p span{
+        display: block;
+        color: hsl(224, 23%, 55%);
+    }
+    a{
+        margin-left: 10%;
+        color: hsl(245, 75%, 52%);
+        font-weight: 800;
+    }
+    a:hover{
+        text-decoration: none;
+        color: hsl(249, 89%, 74%)
+    }
+    .buttons{
+        margin-top: 7%;
+        
+    }
+    .buttons button{
+        display: block;
+        border: none;
+        margin: auto;
+    }
+    .buttons .payment{
+        background-color: hsl(245, 75%, 52%);
+        border-radius: 10px;
+        color: white;
+        padding: 4% 20%;
+        font-size: large;
+        margin-bottom: 5%;
+        
+    }
+    .buttons .payment:hover{
+        background-color: hsl(249, 89%, 67%);
+        
+    }
+    .buttons .cancel{
+        background-color: inherit;
+        color: hsl(224, 23%, 55%);
+        font-size: large;
+
+    }
+    .buttons .cancel:hover{
+        color: hsl(223, 47%, 23%);
+    }
+
+
+
+
+
+    /* Tablet */
+    @media (min-width:768px) and (max-width:1024px) {
+        .subscribe{
+            text-align: center;
+            border-radius: 10px;
+            padding: 5px 0;
+            margin: auto;
+            width: 85%;
+            background-color: hsl(225, 100%, 98%);
+            
+        }      
+    } 
+    
+}
+@media (min-width:1025px){
+    body {
+        background-color: hsl(225, 100%, 94%);
+        background-image: url('images/pattern-background-desktop.svg');
+        background-repeat: repeat-x;
+        margin: 0%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .parent{
+        
+        width: 35%;
+      
+        
+        background-color: white;
+        border-radius: 20px;
+        padding-bottom: 2%;
+
+        
+
+
+
+    }
+    img{
+        width: 100%;
+        border-radius: 20px 20px 0 0;
+
+    }
+    h1{
+        /* font-size: xx-large; */
+        font-weight: 900;
+        color: hsl(223, 47%, 23%);
+        text-align: center;
+
+    }
+    .title { 
+        color: hsl(224, 23%, 55%);
+        white-space: pre-line;
+        text-align: center;
+        /* font-size: large; */
+        line-height: 1.7;
+    }
+    svg {
+        
+        width:48px; 
+        height:48px;
+        vertical-align: middle;
+        margin: 0 45px;
+        
+    }
+    .subscribe{
+        text-align: center;
+        
+        border-radius: 10px;
+        padding: 5px 0;
+        margin: auto;
+        width: 90%;
+        background-color: hsl(225, 100%, 98%);
+        
+    }
+    .subscribe p{
+        
+        display: inline-block;
+        vertical-align: middle;
+        text-align: center;
+        
+    }
+    .subscribe p span{
+        display: block;
+        color: hsl(224, 23%, 55%);
+    }
+    a{
+        margin-left: 10%;
+        color: hsl(245, 75%, 52%);
+        font-weight: 800;
+    }
+    a:hover{
+        text-decoration: none;
+        color: hsl(249, 89%, 74%)
+    }
+    .buttons{
+        margin-top: 7%;
+        
+    }
+    .buttons button{
+        cursor: pointer;
+        display: block;
+        border: none;
+        margin: auto;
+    }
+    .buttons .payment{
+        background-color: hsl(245, 75%, 52%);
+        border-radius: 10px;
+        color: white;
+        padding: 4% 20%;
+        font-size: large;
+        margin-bottom: 5%;
+        
+    }
+    .buttons .payment:hover{
+        background-color: hsl(249, 89%, 67%);
+        
+    }
+    .buttons .cancel{
+        background-color: inherit;
+        color: hsl(224, 23%, 55%);
+        font-size: large;
+
+    }
+    .buttons .cancel:hover{
+        color: hsl(223, 47%, 23%);
+    }
+}
